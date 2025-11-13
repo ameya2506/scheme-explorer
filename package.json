@@ -1,0 +1,16 @@
+{
+  "name": "government-schemes-explorer",
+  "version": "1.0.0",
+  "description": "A multilingual government schemes explorer with TTS support",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required for static site'",
+    "start": "echo 'Static site - serve index.html'"
+  },
+  "keywords": ["government", "schemes", "multilingual", "india"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
